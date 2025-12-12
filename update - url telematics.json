@@ -1,0 +1,817 @@
+{
+    "additional_fields": [
+        {
+            "id": 836,
+            "name": "cc_category",
+            "value": null,
+            "value_name": "14-VTS - High"
+        },
+        {
+            "id": 786,
+            "name": "registration___category_issues",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 810,
+            "name": "deskripsi_tambahan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 837,
+            "name": "cc_dealer_code",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 838,
+            "name": "cc_emergency_assistance",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 811,
+            "name": "utilization___category_issues",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 815,
+            "name": "attachment",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 821,
+            "name": "cc_subscription_id",
+            "value": null,
+            "value_name": "251000022RMDE="
+        },
+        {
+            "id": 823,
+            "name": "cc_telematics_owner",
+            "value": null,
+            "value_name": "01-Call Center"
+        },
+        {
+            "id": 824,
+            "name": "cc_vin",
+            "value": null,
+            "value_name": "ID2MA71N5L0110001"
+        },
+        {
+            "id": 825,
+            "name": "cc_latitude",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 826,
+            "name": "cc_longitude",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 827,
+            "name": "cc_emergency_assistance_other",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 828,
+            "name": "cc_dtc_error",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 829,
+            "name": "cc_additional_information",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 830,
+            "name": "cc_close_additional_information",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 831,
+            "name": "cc_additional_information_user",
+            "value": null,
+            "value_name": "SSW|A Smart key system error has occurred."
+        },
+        {
+            "id": 832,
+            "name": "mobile_toyota_fullname",
+            "value": null,
+            "value_name": "-"
+        },
+        {
+            "id": 833,
+            "name": "mobile_toyota_phone",
+            "value": null,
+            "value_name": "-"
+        },
+        {
+            "id": 834,
+            "name": "mobile_toyota_user_id",
+            "value": null,
+            "value_name": "-"
+        },
+        {
+            "id": 835,
+            "name": "cc_license_plate_number",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 839,
+            "name": "source__tam_dealer",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 840,
+            "name": "media",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 841,
+            "name": "dealer_pembelian",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 842,
+            "name": "dealer_perawatan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 843,
+            "name": "dealer_yang_dikeluhkan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 844,
+            "name": "serious_response",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 845,
+            "name": "kasus_berulang",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 846,
+            "name": "technical_complaint",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 847,
+            "name": "jenis_keluhan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 848,
+            "name": "pilih_kategori_serious_complaint",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 849,
+            "name": "apakah_sudah_menghubungi_cabang",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 850,
+            "name": "pilih_kategori_keluhan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 851,
+            "name": "pilih_klasifikasi_pertama",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 852,
+            "name": "pilih_klasifikasi_kedua",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 853,
+            "name": "pilih_klasifikasi_ketiga",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 854,
+            "name": "special_treatment",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 855,
+            "name": "area",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 856,
+            "name": "profil_customer",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 857,
+            "name": "memiliki_mobil_toyota",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 858,
+            "name": "first_call_resolution",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 859,
+            "name": "has_customer_given_rating",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 860,
+            "name": "kategori_1",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 861,
+            "name": "klasifikasi_pertama__1",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 862,
+            "name": "klasifikasi_kedua__1",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 863,
+            "name": "klasifikasi_ketiga__1",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 864,
+            "name": "kategori_2",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 865,
+            "name": "klasifikasi_pertama__2",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 866,
+            "name": "klasifikasi_kedua__2",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 867,
+            "name": "klasifikasi_ketiga__2",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 868,
+            "name": "kategori_3",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 869,
+            "name": "klasifikasi_pertama__3",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 870,
+            "name": "klasifikasi_kedua__3",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 871,
+            "name": "klasifikasi_ketiga__3",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 872,
+            "name": "kategori_4",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 873,
+            "name": "klasifikasi_pertama__4",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 874,
+            "name": "klasifikasi_kedua__4",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 875,
+            "name": "klasifikasi_ketiga__4",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 876,
+            "name": "kategori_5",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 877,
+            "name": "klasifikasi_pertama__5",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 878,
+            "name": "klasifikasi_kedua__5",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 879,
+            "name": "klasifikasi_ketiga__5",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 880,
+            "name": "tingkat_kepuasan_pelanggan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 881,
+            "name": "model_mobil",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 882,
+            "name": "tipe_mobil",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 883,
+            "name": "dealer",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 884,
+            "name": "cabang_penjualan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 905,
+            "name": "jenis_ssc",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 885,
+            "name": "status_pelanggan",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 886,
+            "name": "cc_user_booking_date",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 887,
+            "name": "cc_dealer_booking_date",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 888,
+            "name": "cc_accident_id",
+            "value": null,
+            "value_name": "15"
+        },
+        {
+            "id": 889,
+            "name": "cc_ticket_number",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 890,
+            "name": "cc_identity_card_image_with_selfie_url",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 891,
+            "name": "cc_stnk_image_url",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 892,
+            "name": "cc_proof_payment_image_url",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 893,
+            "name": "cc_fullname",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 894,
+            "name": "cc_phone_number",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 895,
+            "name": "cc_email",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 896,
+            "name": "cc_identity_card_number",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 897,
+            "name": "cc_identity_card_image_with_selfie",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 898,
+            "name": "cc_stnk_image",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 899,
+            "name": "cc_proof_payment_image",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 900,
+            "name": "toyota_id",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 901,
+            "name": "nama_lengkap",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 902,
+            "name": "alamat_1",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 903,
+            "name": "alamat_2",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 904,
+            "name": "no__hp",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 906,
+            "name": "no__hp_yang_bisa_dihub",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 907,
+            "name": "fax",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 908,
+            "name": "email",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 909,
+            "name": "komentar",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 910,
+            "name": "pertanyaan_1",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 911,
+            "name": "jawaban_1",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 912,
+            "name": "pertanyaan_2",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 913,
+            "name": "jawaban_2",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 914,
+            "name": "pertanyaan_3",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 915,
+            "name": "jawaban_3",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 916,
+            "name": "pertanyaan_4",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 917,
+            "name": "jawaban_4",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 918,
+            "name": "pertanyaan_5",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 919,
+            "name": "jawaban_5",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 920,
+            "name": "catatan_pelanggan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 921,
+            "name": "subscription_id",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 922,
+            "name": "no__rangka",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 923,
+            "name": "no__polisi",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 924,
+            "name": "tahun",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 925,
+            "name": "odometer",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 926,
+            "name": "no__mesin",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 927,
+            "name": "status_kendaraan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 928,
+            "name": "warna",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 929,
+            "name": "status_kepemilikan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 930,
+            "name": "tanggal_delivery",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 931,
+            "name": "alamat_mobil",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 932,
+            "name": "nama_stnk",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 933,
+            "name": "source_ticket",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 934,
+            "name": "tanggal_follow_up_pelanggan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 935,
+            "name": "catatan_follow_up_pelanggan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 936,
+            "name": "isi_keluhan_pelanggan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 937,
+            "name": "isi_permintaan_pelanggan",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 938,
+            "name": "permintaan_repeated_contact",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 939,
+            "name": "file_pendukung",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 940,
+            "name": "mobile_toyota_email",
+            "value": null,
+            "value_name": "-"
+        },
+        {
+            "id": 941,
+            "name": "reporter_name",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 958,
+            "name": "cc_address",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 959,
+            "name": "cc_birthday",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 1276,
+            "name": "has_customer_been_responded_to",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 1277,
+            "name": "vehicle_condition",
+            "value": null,
+            "value_name": null
+        },
+        {
+            "id": 1278,
+            "name": "timestamp",
+            "value": null,
+            "value_name": ""
+        },
+        {
+            "id": 822,
+            "name": "cc_telematics_url",
+            "value": null,
+            "value_name": "https://cc-telematics.toyota.astra.co.id/ticket/ticket/BasicInfo?id=310655"
+        }
+    ],
+    "closed_date": null,
+    "created_at": "2025-12-11 10:50:45 +0700",
+    "creator_id": 123,
+    "creator_name": "Kenfan Charolyne",
+    "crm_company_id": null,
+    "crm_company_name": null,
+    "crm_lead_ids": [],
+    "crm_lead_name": [],
+    "crm_lost_reason_id": null,
+    "crm_lost_reason_name": null,
+    "crm_pipeline_id": 50,
+    "crm_pipeline_name": "14-VTS - High",
+    "crm_priority_id": 8,
+    "crm_priority_name": "Critical",
+    "crm_source_id": 28,
+    "crm_source_name": "mobileToyota",
+    "crm_stage_id": 210,
+    "crm_stage_name": "Open",
+    "currency": "IDR",
+    "event": "update",
+    "expired_date": null,
+    "id": 310655,
+    "name": "Warning Notification - ID2MA71N5L0110001",
+    "object_type": "Crm::Deal",
+    "product_association_ids": [],
+    "product_association_name": [],
+    "product_association_price": [],
+    "product_association_quantity": [],
+    "product_association_total_price": [],
+    "size": null,
+    "slug": "warning-notification-id2ma71n5l0110001-fb4e7807-8c79-4050-bd79-d9118b2e5cb7",
+    "start_date": null,
+    "updated_at": "2025-12-11 10:50:49 +0700"
+}

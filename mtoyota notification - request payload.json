@@ -1,0 +1,16 @@
+{
+    "data": {
+        "caseID": 310655,
+        "caseReason": "",
+        "caseStatus": "On Progress",
+        "dealerBookingDate": "",
+        "isBookingService": "NO",
+        "isChangeOwnership": "NO",
+        "statusCode": "00",
+        "statusDescription": "",
+        "subscriptionId": "251000022RMDE=",
+        "vin": "ID2MA71N5L0110001"
+    },
+    "notificationSubType": "CASE_STATUS_UPDATE",
+    "notificationType": "CASE"
+}
